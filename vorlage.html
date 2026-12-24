@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="{{sprache}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{titel}}</title>
+<meta name="description" content="{{beschreibung}}">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="{{hier}}">
+<link rel="alternate" hreflang="en" href="{{seite}}">
+<link rel="alternate" hreflang="de" href="{{seite}}de/">
+<meta property="og:title" content="{{titel}}">
+<meta property="og:description" content="{{beschreibung}}">
+<meta property="og:image" content="{{bilder}}">
+<meta property="og:url" content="{{hier}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{basis}}icon.svg" type="image/svg+xml">
+<link rel="preload" href="{{basis}}schrift/barlow-condensed-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{basis}}stil.css">
+<script src="{{basis}}spule.js" defer></script>
+</head>
+<body>
+<header>
+	<a class="marke" href="#oben">Spulenwerk</a>
+	<nav><a href="{{andere_url}}" hreflang="{{andere_code}}" lang="{{andere_code}}">{{andere}}</a><a href="{{repo}}">{{quelltext}}</a></nav>
+</header>
+
+<div class="buehne">
+<aside aria-hidden="true">
+	<div class="gross spule"><i></i><b><s></s><s></s><s></s></b></div>
+	<p class="waage"><span id="gramm">1000</span> g <small data-leer="{{leer}}" data-noch="{{noch}}">{{noch}}</small></p>
+</aside>
+
+<main id="oben">
+	<section class="held">
+		<h1>{{h1}}</h1>
+		<p class="vorspann">{{vorspann}}</p>
+		<p class="los"><a class="knopf" href="#install">{{laden}}</a><span>{{installieren}}</span></p>
+		<p class="hinweis">{{scroll}}</p>
+	</section>
+
+	<section>
+		<h2>{{wand_h}}</h2>
+		<p>{{wand_p}}</p>
+		<div class="wand">{{wand}}</div>
+	</section>
+
+	<section>
+		<h2>{{check_h}}</h2>
+		<p>{{check_p}}</p>
+		<ul class="karte check">
+			<li><em style="background:#151514"></em><span><strong>{{c1}}</strong><small>{{c1s}}</small></span><data>{{g1}}</data></li>
+			<li class="knapp"><em style="background:#9B2B22"></em><span><strong>{{c2}}</strong><small>{{c2s}}</small><small><b>{{c3}}</b> {{c3s}}</small></span><data>{{g2}}</data></li>
+		</ul>
+	</section>
+
+	<section>
+		<h2>{{abzug_h}}</h2>
+		<p>{{abzug_p}}</p>
+		<img class="bild" src="{{basis}}bilder/live.png" width="1920" height="930" alt="{{live_alt}}" loading="lazy">
+	</section>
+
+	<section>
+		<h2>{{pause_h}}</h2>
+		<p>{{pause_p}}</p>
+		<div class="post"><p class="karte"><strong>{{n1}}</strong>{{n1s}}</p><p class="karte"><strong>{{n2}}</strong>{{n2s}}</p></div>
+	</section>
+
+	<section>
+		<h2>{{mehr_h}}</h2>
+		<dl>
+			<div><dt>{{m1}}</dt><dd>{{m1t}}</dd></div><div><dt>{{m2}}</dt><dd>{{m2t}}</dd></div><div><dt>{{m3}}</dt><dd>{{m3t}}</dd></div>
+			<div><dt>{{m4}}</dt><dd>{{m4t}}</dd></div><div><dt>{{m5}}</dt><dd>{{m5t}}</dd></div><div><dt>{{m6}}</dt><dd>{{m6t}}</dd></div>
+		</dl>
+	</section>
+
+	<section>
+		<h2>{{dir_h}}</h2>
+		<p>{{dir_p}}</p>
+	</section>
+
+	<section id="install">
+		<h2>{{inst_h}}</h2>
+		<div class="karte weg"><h3>Windows 10, 11</h3><p>{{win}}</p><p><a class="knopf" href="{{repo}}/releases/latest">{{win_k}}</a></p><p class="klein">{{win_h}}</p></div>
+		<div class="karte weg"><h3>Linux</h3><p>{{lin}}</p><div class="code"><pre><code>tar xzf spulenwerk-*-linux-*.tar.gz
+cd spulenwerk-*/
+sudo ./install.sh</code></pre><button type="button" data-kopiert="{{kopiert}}">{{kopieren}}</button></div><p><a class="knopf leer" href="{{repo}}/releases/latest">{{lin_k}}</a></p></div>
+		<div class="karte weg"><h3>Docker</h3><p>{{dock}}</p><div class="code"><pre><code>curl -O https://raw.githubusercontent.com/spulenwerk/spulenwerk/main/compose.yaml
+docker compose up -d</code></pre><button type="button" data-kopiert="{{kopiert}}">{{kopieren}}</button></div></div>
+	</section>
+
+	<section>
+		<h2>{{drucker_h}}</h2>
+		<p>{{drucker_p}}</p>
+		<p><a class="knopf leer" href="{{repo}}/issues/new?template=printer.yml">{{drucker_k}}</a></p>
+	</section>
+
+	<section class="ende">
+		<h2>{{ende_h}}</h2>
+		<p>{{ende_p}}</p>
+		<p><a class="knopf" href="#install">{{ende_k}}</a></p>
+	</section>
+</main>
+</div>
+
+<footer>
+	<nav><a href="{{repo}}{{anleitung_url}}">{{anleitung}}</a><a href="{{repo}}/blob/main/CHANGELOG.md">{{neuigkeiten}}</a><a href="{{repo}}/issues">{{hilfe}}</a><a href="{{repo}}/blob/main/LICENSE">{{lizenz}}</a></nav>
+	<p>{{fuss}} <a href="https://openfilamentdatabase.org">Open Filament Database</a>.</p>
+</footer>
+</body>
+</html>

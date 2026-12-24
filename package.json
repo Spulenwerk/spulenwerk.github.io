@@ -1,0 +1,13 @@
+{
+	"name": "spulenwerk-website",
+	"private": true,
+	"type": "module",
+	"license": "AGPL-3.0-or-later",
+	"scripts": {
+		"build": "node bauen.mjs"
+	},
+	"devDependencies": {
+		"@fontsource/barlow": "5.3.1",
+		"@fontsource/barlow-condensed": "5.3.1"
+	}
+}
