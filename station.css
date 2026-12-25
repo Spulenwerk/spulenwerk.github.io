@@ -1,0 +1,14 @@
+/* Nur für die Seite der Spulenstation, ergänzt stil.css. */
+.stationsseite main { max-width: 1440px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 64px); } .stationsseite main::before { content: none; }
+.stationsseite section { padding-block: clamp(40px, 8vh, 90px); }
+.auftakt { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(28px, 5vw, 80px); align-items: center; } .auftakt img { width: 100%; height: auto; border-radius: 7px; } .auftakt h1 { font-size: clamp(3.4rem, 7.4vw, 7.4rem); }
+.vorspann { font-size: clamp(1.15rem, 1.6vw, 1.4rem); line-height: 1.45; margin: 24px 0 28px; max-width: 32em; }
+.ablauf { list-style: none; margin: 0 0 40px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 28px; } .ablauf img { display: block; width: 100%; height: auto; border: 8px solid var(--flansch); border-radius: 10px; margin-bottom: 14px; } .ablauf strong { display: block; margin-bottom: 6px; }
+.teile { list-style: none; margin: 0; max-width: 900px; } .teile li { display: grid; grid-template-columns: minmax(170px, 230px) 1fr; gap: 6px 24px; padding: 14px 0; } .teile li + li { border-top: 1px solid var(--linie); } .teile li:first-child { padding-top: 0; } .teile li:last-child { padding-bottom: 0; }
+.schritte { margin: 0; padding: 0; list-style: none; counter-reset: s; max-width: 900px; } .schritte > li { counter-increment: s; position: relative; padding: 0 0 26px 62px; } .schritte > li::before { content: counter(s); position: absolute; left: 0; top: -4px; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: var(--tinte); color: var(--karte); font: 700 1.4rem/1 var(--cond); } .schritte p { margin: 6px 0 0; max-width: 62ch; }
+table { border-collapse: collapse; margin-top: 14px; font-variant-numeric: tabular-nums; } th, td { text-align: left; padding: 7px 34px 7px 0; border-bottom: 1px solid var(--linie); } th { font: 600 1.15rem/1.2 var(--cond); }
+.stationsseite .weg button.knopf { cursor: pointer; } .weg .klein { margin: 12px 0 0; }
+@media (max-width: 860px) { .auftakt { grid-template-columns: 1fr; } .teile li { grid-template-columns: 1fr; } .stationsseite footer { padding-bottom: 60px; } }
+.bau { align-items: start; } .bau .schritte > li:last-child { padding-bottom: 0; } .bau img { position: sticky; top: 24px; }
+@media (max-width: 860px) { .bau img { position: static; } }
+.beta { display: flex; gap: 16px; align-items: baseline; max-width: 76ch; margin: 0 0 56px; padding: 16px 20px; border: 2px solid currentColor; border-radius: 6px; } .beta strong { flex: none; font: 700 1.25rem/1.2 'Barlow Condensed', sans-serif; }

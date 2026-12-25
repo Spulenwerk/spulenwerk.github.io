@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="{{sprache}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{s_titel}}</title>
+<meta name="description" content="{{s_beschreibung}}">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="{{hier}}station/">
+<link rel="alternate" hreflang="en" href="{{seite}}station/">
+<link rel="alternate" hreflang="de" href="{{seite}}de/station/">
+<meta property="og:title" content="{{s_titel}}">
+<meta property="og:description" content="{{s_beschreibung}}">
+<meta property="og:image" content="{{seite}}bilder/station-{{sprache}}.jpg">
+<meta property="og:url" content="{{hier}}station/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{basis}}icon.svg" type="image/svg+xml">
+<link rel="preload" href="{{basis}}schrift/barlow-condensed-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{basis}}stil.css">
+<link rel="stylesheet" href="{{basis}}station.css">
+<script type="module" src="{{basis}}flashen/install-button.js"></script>
+</head>
+<body class="stationsseite">
+<header>
+	<a class="marke" href="{{start}}">Spulenwerk</a>
+	<nav><a href="{{s_andere_url}}" hreflang="{{andere_code}}" lang="{{andere_code}}">{{andere}}</a><a href="{{repo}}/tree/main/station">{{quelltext}}</a></nav>
+</header>
+<main>
+	<section class="auftakt">
+		<div>
+			<h1>{{s_h1}}</h1>
+			<p class="vorspann">{{s_vorspann}}</p>
+			<p class="los"><a class="knopf" href="#bauen">{{s_bauen_k}}</a><a class="knopf leer" href="#installieren">{{s_inst_k}}</a></p>
+		</div>
+		<img src="{{basis}}bilder/station-{{sprache}}.jpg" width="1600" height="1200" alt="{{s_bild_alt}}">
+	</section>
+
+	<p class="beta"><strong>{{s_beta_h}}</strong> <span>{{s_beta}} <a href="{{repo}}/issues">GitHub</a></span></p>
+
+	<section>
+		<h2>{{s_was_h}}</h2>
+		<ol class="ablauf">
+			<li><img src="{{basis}}bilder/station-{{sprache}}-1.png" width="640" height="480" alt="{{s_a1_alt}}" loading="lazy"><strong>{{s_a1}}</strong><span>{{s_a1t}}</span></li>
+			<li><img src="{{basis}}bilder/station-{{sprache}}-2.png" width="640" height="480" alt="{{s_a2_alt}}" loading="lazy"><strong>{{s_a2}}</strong><span>{{s_a2t}}</span></li>
+			<li><img src="{{basis}}bilder/station-{{sprache}}-3.png" width="640" height="480" alt="{{s_a3_alt}}" loading="lazy"><strong>{{s_a3}}</strong><span>{{s_a3t}}</span></li>
+		</ol>
+		<dl><div><dt>{{s_k1}}</dt><dd>{{s_k1t}}</dd></div><div><dt>{{s_k2}}</dt><dd>{{s_k2t}}</dd></div><div><dt>{{s_k3}}</dt><dd>{{s_k3t}}</dd></div></dl>
+	</section>
+
+	<section id="bauen">
+		<h2>{{s_teile_h}}</h2>
+		<p>{{s_teile_p}}</p>
+		<ul class="karte teile">
+			<li><strong>Freenove FNK0104B</strong><span>{{s_t1}}</span></li>
+			<li><strong>PN532 V3</strong><span>{{s_t2}}</span></li>
+			<li><strong>NTAG215</strong><span>{{s_t3}}</span></li>
+			<li><strong>{{s_t4h}}</strong><span>{{s_t4}} <a href="{{repo}}/tree/main/station/case">{{s_t4k}}</a></span></li>
+			<li><strong>{{s_t5h}}</strong><span>{{s_t5}}</span></li>
+		</ul>
+	</section>
+
+	<section>
+		<h2>{{s_bau_h}}</h2>
+		<ol class="schritte">
+			<li><strong>{{s_b1}}</strong><p>{{s_b1t}}</p></li>
+			<li><strong>{{s_b2}}</strong><p>{{s_b2t}}</p></li>
+			<li><strong>{{s_b3}}</strong><p>{{s_b3t}}</p>
+				<table><thead><tr><th>{{s_k_bild}}</th><th>PN532</th></tr></thead><tbody><tr><td>3.3V</td><td>VCC</td></tr><tr><td>GND</td><td>GND</td></tr><tr><td>IO16 (SDA)</td><td>SDA / TXD</td></tr><tr><td>IO15 (SCL)</td><td>SCL / RXD</td></tr></tbody></table></li>
+		</ol>
+	</section>
+
+	<section id="installieren">
+		<h2>{{s_inst_h}}</h2>
+		<p>{{s_inst_p}}</p>
+		<div class="karte weg">
+			<esp-web-install-button manifest="{{basis}}station/manifest.json">
+				<button slot="activate" class="knopf">{{s_inst_los}}</button>
+				<p slot="unsupported">{{s_inst_nein}}</p>
+				<p slot="not-allowed">{{s_inst_https}}</p>
+			</esp-web-install-button>
+			<p class="klein">{{s_inst_hilfe}}</p>
+			<p class="klein">Firmware {{firmware}}</p>
+		</div>
+	</section>
+
+	<section id="zusammenbauen">
+		<h2>{{s_z_h}}</h2>
+		<p>{{s_z_p}}</p>
+		<div class="auftakt bau">
+		<ol class="schritte">
+			<li><strong>{{s_z1}}</strong><p>{{s_z1t}}</p></li>
+			<li><strong>{{s_z2}}</strong><p>{{s_z2t}}</p></li>
+			<li><strong>{{s_z3}}</strong><p>{{s_z3t}}</p></li>
+			<li><strong>{{s_z4}}</strong><p>{{s_z4t}}</p></li>
+			<li><strong>{{s_z5}}</strong><p>{{s_z5t}}</p></li>
+			<li><strong>{{s_z6}}</strong><p>{{s_z6t}}</p></li>
+			<li><strong>{{s_z7}}</strong><p>{{s_z7t}}</p></li>
+		</ol>
+		<img src="{{basis}}bilder/station-back.jpg" width="1600" height="1200" alt="{{s_z_alt}}" loading="lazy">
+		</div>
+	</section>
+
+	<section>
+		<h2>{{s_kop_h}}</h2>
+		<ol class="schritte">
+			<li><strong>{{s_p1}}</strong><p>{{s_p1t}}</p></li>
+			<li><strong>{{s_p2}}</strong><p>{{s_p2t}}</p></li>
+			<li><strong>{{s_p3}}</strong><p>{{s_p3t}}</p></li>
+		</ol>
+	</section>
+
+	<section>
+		<h2>{{s_hilfe_h}}</h2>
+		<dl><div><dt>{{s_h1f}}</dt><dd>{{s_h1a}}</dd></div><div><dt>{{s_h2f}}</dt><dd>{{s_h2a}}</dd></div><div><dt>{{s_h3f}}</dt><dd>{{s_h3a}}</dd></div><div><dt>{{s_h4f}}</dt><dd>{{s_h4a}}</dd></div></dl>
+		<p><a class="knopf leer" href="{{repo}}/issues">{{hilfe}}</a></p>
+	</section>
+</main>
+<footer>
+	<nav><a href="{{start}}">Spulenwerk</a><a href="{{repo}}/tree/main/station">{{quelltext}}</a><a href="{{repo}}/blob/main/LICENSE">{{lizenz}}</a></nav>
+	<p>{{s_fuss}}</p>
+</footer>
+</body>
+</html>
